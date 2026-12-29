@@ -1,0 +1,1664 @@
+<?xml version='1.0' encoding='utf-8'?>
+<UIRelatedSounds>
+  <Items>
+    <Item>
+      <name>focus</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/focus</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>critical</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/critical</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>switch</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/switch</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>ward</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/ward</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_focus</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_focus</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_critical</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_critical</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_switch</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_switch</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_ward</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_ward</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>forecast</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/forecast</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_forecast</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_forecast</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>active</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/active</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>voice_active</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/voice_active</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>cover</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/cover</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_team</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_team</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_warrior</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_warrior</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_paladin</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_paladin</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_stalker</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_stalker</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_priest</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_priest</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_druid</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_druid</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_mage</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_mage</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_necromancer</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_necromancer</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_psionic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_psionic</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_bard</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_bard</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_engineer</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_engineer</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>male_warlock</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/male_warlock</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_team</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_team</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_warrior</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_warrior</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_paladin</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_paladin</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_stalker</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_stalker</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_priest</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_priest</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_druid</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_druid</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_mage</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_mage</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_necromancer</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_necromancer</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_psionic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_psionic</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_bard</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_bard</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_engineer</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_engineer</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>female_warlock</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/female_warlock</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_berserk</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_berserk</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_rage</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_rage</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_bedlam</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_bedlam</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_lunge</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_lunge</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_judgment</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_judgment</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_discharge</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_discharge</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_light</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_light</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_dark</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_dark</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_hand</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_hand</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_touch</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_touch</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_breath</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_breath</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_hunt</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_hunt</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_flame</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_flame</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_trap</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_trap</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_shot</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_shot</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_storm</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_storm</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_hail</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_hail</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_front</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_front</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_meteor</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_meteor</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_supreme</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_supreme</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_psy</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_psy</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_entropy</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_entropy</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_mania</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_mania</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_eater</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_eater</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_chaos</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_chaos</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_doomsday</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_doomsday</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_entree</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_entree</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_romance</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_romance</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_express</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_express</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_threat</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_threat</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_colossus</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_colossus</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_beasts</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_beasts</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_sky</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_sky</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_elements</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_elements</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_tempest</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_tempest</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_ward</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_ward</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_barrier</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_barrier</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_defend</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_defend</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_shield</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_shield</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_shadow</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_shadow</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_blood</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_blood</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_lightarmor</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_lightarmor</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_holy</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_holy</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_word</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_word</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_shroud</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_shroud</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_advice</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_advice</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_lighthelp</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_lighthelp</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_martyr</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_martyr</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_unity</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_unity</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_vow</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_vow</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_shelter</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_shelter</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_bark</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_bark</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_shell</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_shell</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_spirit</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_spirit</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_balance</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_balance</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_return</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_return</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_mist</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_mist</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_well</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_well</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_seed</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_seed</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_heal</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_heal</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_healray</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_healray</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_ray</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_ray</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_renew</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_renew</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_cleanse</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_cleanse</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_purge</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_purge</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_prayer</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_prayer</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_guard</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_guard</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_aura</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_aura</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_health</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_health</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_bravery</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_bravery</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_brave</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_brave</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_song</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_song</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_denial</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_denial</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_march</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_march</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_overture</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_overture</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_acoustic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_acoustic</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_resonant</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_resonant</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_armor</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_armor</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_field</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_field</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_clinic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_clinic</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_sanatorium</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_sanatorium</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_energy</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_energy</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_aegis</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_aegis</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_form</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_form</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_magic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_magic</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_star</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_star</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_echo</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_echo</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_sphere</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_sphere</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_veil</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_veil</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_darkveil</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_darkveil</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_turtle</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_turtle</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_guardstance</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_guardstance</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_citadel</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_citadel</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_pendulum</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_pendulum</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_veilshadow</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_veilshadow</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_roar</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_roar</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_splendor</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_splendor</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_d_force</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_d_force</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_jump</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_jump</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_rush</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_rush</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_chains</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_chains</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_harpoon</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_harpoon</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sweep</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sweep</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_stomp</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_stomp</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_harvest</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_harvest</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_bull</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_bull</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_adrenaline</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_adrenaline</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_headbutt</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_headbutt</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_respite</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_respite</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_cry</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_cry</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sacrifice</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sacrifice</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_shout</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_shout</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_courage</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_courage</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_duel</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_duel</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_smoke</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_smoke</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_poison</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_poison</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_root</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_root</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_step</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_step</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_camo</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_camo</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_blind</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_blind</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sleep</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sleep</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_slow</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_slow</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_grit</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_grit</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_flash</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_flash</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_speed</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_speed</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_cold</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_cold</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_comet</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_comet</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_teleport</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_teleport</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_snow</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_snow</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_shift</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_shift</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_supernova</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_supernova</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_blizzard</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_blizzard</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_twister</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_twister</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_swirl</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_swirl</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_thunder</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_thunder</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_tornado</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_tornado</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_balance</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_balance</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_bloom</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_bloom</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_path</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_path</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_woods</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_woods</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_king</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_king</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_stun</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_stun</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_song</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_song</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_slumber</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_slumber</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_scare</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_scare</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_mind</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_mind</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_horror</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_horror</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_phantom</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_phantom</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_clone</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_clone</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_disintegrate</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_disintegrate</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_impulse</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_impulse</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_silence</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_silence</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_prison</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_prison</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_angel</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_angel</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_ground</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_ground</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_smite</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_smite</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_devotion</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_devotion</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_reanimate</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_reanimate</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_ties</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_ties</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_virus</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_virus</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_disease</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_disease</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_fear</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_fear</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_feast</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_feast</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_execution</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_execution</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_kingdom</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_kingdom</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_ritual</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_ritual</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sacrifice_dark</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sacrifice_dark</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_shadowrun</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_shadowrun</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sneak</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sneak</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_rageform</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_rageform</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_exile</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_exile</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_razor</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_razor</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_pain</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_pain</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_tank</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_tank</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_reaction</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_reaction</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_draw</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_draw</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_shocker</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_shocker</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_acid</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_acid</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_turret</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_turret</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_mine</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_mine</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_bomb</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_bomb</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_heat</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_heat</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_injection</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_injection</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_reaper</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_reaper</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_note</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_note</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_requiem</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_requiem</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_anthem</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_anthem</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_cloak</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_cloak</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_throw</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_throw</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_knife</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_knife</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_songburst</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_songburst</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_unity</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_unity</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_revenge</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_revenge</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sentence</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sentence</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_break</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_break</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_invasion</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_invasion</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_sword</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_sword</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_spite</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_spite</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_provoke</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_provoke</name>
+      </resource>
+    </Item>
+    <Item>
+      <name>foe_x_fanatic</name>
+      <resource>
+        <project href="FocusAlertArena18.xdb" />
+        <name>FocusAlertArena18/foe_x_fanatic</name>
+      </resource>
+    </Item>
+  </Items>
+</UIRelatedSounds>

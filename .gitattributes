@@ -1,0 +1,14 @@
+* -text
+*.md text eol=lf
+*.lua text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.png binary
+*.wav binary
+*.bev binary
+*.bsb binary
+*.bin binary
+*.pak binary
+# XDBs and localized resources are copied to the package byte for byte.
+*.xdb -text diff
+*.fdp -text diff

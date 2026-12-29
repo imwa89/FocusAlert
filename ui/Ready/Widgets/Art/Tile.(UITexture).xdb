@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UITexture>
+  <mipSW>-1</mipSW>
+  <mipsNumber>1</mipsNumber>
+  <generateMipChain>false</generateMipChain>
+  <type>DXT5</type>
+  <width>8</width>
+  <height>8</height>
+  <realWidth>8</realWidth>
+  <realHeight>8</realHeight>
+  <disableLODControl>false</disableLODControl>
+  <alphaTex>true</alphaTex>
+  <binaryFileSize>23</binaryFileSize>
+  <binaryFile href="Tile.(UITexture).bin" />
+  <binaryFileSize2>0</binaryFileSize2>
+  <binaryFile2 href="" />
+  <wrap>false</wrap>
+  <atlasPart>true</atlasPart>
+  <pool>UNDEFINED</pool>
+</UITexture>

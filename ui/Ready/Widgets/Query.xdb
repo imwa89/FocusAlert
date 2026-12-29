@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetEditLine>
+  <Name>FAQuery</Name>
+  <Placement>
+    <X>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>120</Size>
+    </X>
+    <Y>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>24</Size>
+    </Y>
+  </Placement>
+  <TransparentInput>false</TransparentInput>
+  <Cursor1Layer href="Art/CursorLight.(WidgetLayerSimpleTexture).xdb" />
+  <Cursor2Layer href="Art/CursorDim.(WidgetLayerSimpleTexture).xdb" />
+  <CursorWidth>1</CursorWidth>
+  <CursorChangeTimeMs>500</CursorChangeTimeMs>
+  <ReactionChanged>FA_SearchChanged</ReactionChanged>
+  <ReactionEnter>FA_SearchDone</ReactionEnter>
+  <ReactionEsc>FA_SearchDone</ReactionEsc>
+  <maxSymbolsCount>32</maxSymbolsCount>
+  <TextStyle>
+    <ellipsis>false</ellipsis>
+    <wrapText>false</wrapText>
+    <multiline>false</multiline>
+    <Align>ALIGNY_MIDDLE</Align>
+  </TextStyle>
+  <globalClassName>FAQueryText</globalClassName>
+  <selectionClassName>FAQuerySelected</selectionClassName>
+  <selectionLayer href="Art/Mark.(WidgetLayerSimpleTexture).xdb" />
+</WidgetEditLine>

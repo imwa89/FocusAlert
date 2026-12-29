@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetLayerTiledTexture>
+  <Color>0x22ffffff</Color>
+  <Grayed>false</Grayed>
+  <BlendEffect>BLEND_EFFECT_ALPHABLND</BlendEffect>
+  <flatPlacement>false</flatPlacement>
+  <lazyLoad>false</lazyLoad>
+  <textureItem href="Cut.(UISingleTexture).xdb#xpointer(/UISingleTexture)" />
+  <Layout>
+    <LeftX>7</LeftX>
+    <MiddleX>18</MiddleX>
+    <RightX>7</RightX>
+    <TopY>7</TopY>
+    <MiddleY>18</MiddleY>
+    <BottomY>7</BottomY>
+  </Layout>
+  <layoutTypeX>WIDGET_LAYER_TILED_LAYOUT_TYPE_SCALED</layoutTypeX>
+  <layoutTypeY>WIDGET_LAYER_TILED_LAYOUT_TYPE_SCALED</layoutTypeY>
+</WidgetLayerTiledTexture>

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/FocusAlert.pak
+/*_preview.wav
+/ui/*.svg
+/audio/build/
+/audio/record_*.wav
+/audio/spell_voices.json
+/docs/ModdingDocuments/
+/combat/lib/
+*.log

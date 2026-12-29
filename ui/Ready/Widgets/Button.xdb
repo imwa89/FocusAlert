@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetButton>
+  <Name>FAButton</Name>
+  <Placement>
+    <X>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>120</Size>
+    </X>
+    <Y>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>24</Size>
+    </Y>
+  </Placement>
+  <IgnoreDblClick>true</IgnoreDblClick>
+  <Variants>
+    <Item>
+      <PushedOffset x="0" y="0" />
+      <StateNormal>
+        <LayerMain href="Art/Click.(WidgetLayerTiledTexture).xdb" />
+      </StateNormal>
+      <StateHighlighted>
+        <LayerMain href="Art/Hover.(WidgetLayerTiledTexture).xdb" />
+      </StateHighlighted>
+      <StatePushed>
+        <LayerMain href="Art/Push.(WidgetLayerTiledTexture).xdb" />
+      </StatePushed>
+      <Reaction>FA_Button</Reaction>
+      <ReactionOnUp>true</ReactionOnUp>
+    </Item>
+  </Variants>
+</WidgetButton>

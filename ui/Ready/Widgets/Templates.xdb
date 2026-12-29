@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetPanel>
+  <Name>FATemplates</Name>
+  <Children>
+    <Item href="Root.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Rim.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Flat.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Target.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Dials.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Shield.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Handle.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Check.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Listen.xdb#xpointer(/WidgetPanel)" />
+    <Item href="Label.xdb#xpointer(/WidgetTextView)" />
+    <Item href="Button.xdb#xpointer(/WidgetButton)" />
+  </Children>
+  <Placement>
+    <X>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>120</Size>
+    </X>
+    <Y>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Pos>0</Pos>
+      <Size>24</Size>
+    </Y>
+  </Placement>
+  <Visible>false</Visible>
+  <TransparentInput>true</TransparentInput>
+</WidgetPanel>

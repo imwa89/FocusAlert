@@ -1,0 +1,2 @@
+# Offline simulations and UI checks. Building the package needs only Python.
+lupa==2.9
